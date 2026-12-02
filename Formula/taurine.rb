@@ -70,6 +70,10 @@ class Taurine < Formula
   end
 
   test do
-    assert_match "taurine", shell_output("#{bin}/taurine help")
+    # The usage text lists the commands, so a shim that cannot reach the bundled
+    # binary, or a CLI without them, fails here.
+    output = shell_output("#{bin}/taurine help")
+    assert_match "taurine lockable", output
+    assert_match "taurine why", output
   end
 end
