@@ -1,8 +1,8 @@
 class Sucher < Formula
   desc "Fast terminal viewer and browser for markdown, sheets, PDF, images, video"
   homepage "https://github.com/john-athan/sucher"
-  url "https://github.com/john-athan/sucher/archive/refs/tags/v0.9.10.tar.gz"
-  sha256 "10662893489c114394cce8c4bcf3885c9cf61dae1b76863fecca9ef2caa69617"
+  url "https://github.com/john-athan/sucher/archive/refs/tags/v0.9.11.tar.gz"
+  sha256 "d55d7eae31ac54d054ae8a7c284f84e562fb0ea0d3f5c28960da00f4d11009e6"
   license "MIT"
 
   depends_on "rust" => :build
