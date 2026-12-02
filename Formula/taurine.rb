@@ -1,8 +1,8 @@
 class Taurine < Formula
   desc "Keep your Mac awake, with a reason (menu bar caffeine tool)"
   homepage "https://github.com/john-athan/taurine"
-  url "https://github.com/john-athan/taurine/archive/refs/tags/v1.7.5.tar.gz"
-  sha256 "244aef96d570d809b8b837c849f726e7b379b1e6fdd23e00de5ec7bb9d65f235"
+  url "https://github.com/john-athan/taurine/archive/refs/tags/v1.7.6.tar.gz"
+  sha256 "6a1972ec6242d81aa8f0b40bc9839c017b0817286cea49cb2e000574aced864e"
   license "MIT"
 
   depends_on :macos
