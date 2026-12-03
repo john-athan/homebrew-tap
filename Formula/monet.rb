@@ -1,8 +1,8 @@
 class Monet < Formula
   desc "Menu bar agent and local file viewer for a self-hosted Monet photo library"
   homepage "https://github.com/john-athan/monet"
-  url "https://github.com/john-athan/monet/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "cf350f6338a87e0df2254aa73e53b1bf2b5768de3e8829456bbad1def0ce794c"
+  url "https://github.com/john-athan/monet/archive/refs/tags/v0.2.1.tar.gz"
+  sha256 "8feefbceea4847808c3f0706d0a9c4f4aa2ddfb80cf659e509977252dbcbeef0"
   license "MIT"
 
   depends_on :macos
