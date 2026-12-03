@@ -12,6 +12,7 @@ Homebrew downloads:
 | Formula | Project | License | Notices in the tarball |
 | --- | --- | --- | --- |
 | `sucher` | [john-athan/sucher](https://github.com/john-athan/sucher) | MIT | `THIRD_PARTY.md`, `THIRD_PARTY_LICENSES.md`, from v0.6.2 |
+| `monet` | [john-athan/monet](https://github.com/john-athan/monet) | MIT | none needed: the Mac app builds from `mac/` with swiftc alone and links nothing in |
 | `taurine` | [john-athan/taurine](https://github.com/john-athan/taurine) | MIT | none needed: no dependencies, nothing is linked in |
 
 sucher links its Rust dependencies statically, so the installed binary contains
