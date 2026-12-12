@@ -1,8 +1,8 @@
 class Sesam < Formula
   desc "One search bar over 1Password, KeePassXC and the Apple Keychain"
   homepage "https://github.com/john-athan/sesam"
-  url "https://github.com/john-athan/sesam/archive/refs/tags/v0.2.2.tar.gz"
-  sha256 "9f6eb2ff7ad4b8e4f9b95add854b5abb22d17453645d72e4e7a84324ce2a133d"
+  url "https://github.com/john-athan/sesam/archive/refs/tags/v0.2.3.tar.gz"
+  sha256 "785194f3879d40c3ee05ed8d6881646c170e7af7aa09b03e13fe021736a61f8d"
   license "MIT"
 
   depends_on :macos
