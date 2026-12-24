@@ -19,7 +19,7 @@ class Sucher < Formula
     # `cargo build` rather than `cargo install`, because the build stages a
     # sidecar library next to the binary and `cargo install` copies only the
     # binary itself.
-    system "cargo", "build", "--release", "--locked" # rubocop:disable FormulaAudit/Text
+    system "cargo", "build", "--release", "--locked"
     bin.install "target/release/sucher"
 
     # sucher loads libpdfium at runtime and deliberately does not carry a copy
