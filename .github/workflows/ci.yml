@@ -35,6 +35,8 @@ jobs:
           mkdir -p "$(dirname "$tap_dir")"
           rm -rf "$tap_dir"
           ln -s "$GITHUB_WORKSPACE" "$tap_dir"
+          # Homebrew loads no formula from a tap nobody has trusted; this one is the checkout itself.
+          brew trust john-athan/tap
 
       - name: Validate
         run: tools/validate.sh
