@@ -8,21 +8,25 @@ brew install john-athan/tap/<formula>
 
 ## Formulae
 
+<!-- formulae: written by tools/readme.py -->
+
 | Formula | What it is |
 |---|---|
-| [`taurine`](https://github.com/john-athan/taurine) | Keep your Mac awake, with a reason, menu bar caffeine tool. |
-| [`sesam`](https://github.com/john-athan/sesam) | One search bar over 1Password, KeePassXC and the Apple Keychain. |
-| [`linkrouter`](https://github.com/john-athan/linkrouter) | Default browser that picks the browser and profile by the folder you clicked in. |
-| [`monet`](https://github.com/john-athan/monet) | Menu bar agent of a self-hosted photo library, and a viewer that opens sheets, Word files, PDFs and photos without uploading them. |
-| [`sucher`](https://github.com/john-athan/sucher) | Fast terminal viewer for markdown, spreadsheets, PDF, images, video & docx. |
+| [`linkrouter`](https://github.com/john-athan/linkrouter) | Default browser that picks the browser and profile by the folder you clicked in |
+| [`monet`](https://github.com/john-athan/monet) | Menu bar agent and local file viewer for a self-hosted Monet photo library |
+| [`sesam`](https://github.com/john-athan/sesam) | One search bar over 1Password, KeePassXC and the Apple Keychain |
+| [`sucher`](https://github.com/john-athan/sucher) | Fast terminal viewer and browser for markdown, sheets, PDF, images, video |
+| [`taurine`](https://github.com/john-athan/taurine) | Keep your Mac awake, with a reason (menu bar caffeine tool) |
 
 ```bash
-brew install john-athan/tap/taurine
-brew install john-athan/tap/sucher
-brew install john-athan/tap/sesam
 brew install john-athan/tap/linkrouter
 brew install john-athan/tap/monet
+brew install john-athan/tap/sesam
+brew install john-athan/tap/sucher
+brew install john-athan/tap/taurine
 ```
+
+<!-- /formulae -->
 
 The Mac apps (`taurine`, `sesam`, `linkrouter`, `monet`) build into the Cellar. Run
 `<name>-install` once after each install and upgrade: it copies the app to

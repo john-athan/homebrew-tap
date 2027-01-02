@@ -3,6 +3,7 @@
 # `oss check homebrew-tap` before a formula change is pushed.
 set -eu
 cd "$(dirname "$0")/.."
+python3 tools/readme.py --check
 # FormulaAudit/Text demands `cargo install` for any rust formula. sucher stages a
 # sidecar library beside its binary during the build and `cargo install` copies
 # out only the binary, so the formula calls `cargo build` on purpose and
